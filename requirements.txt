@@ -1,0 +1,6 @@
+Flask
+pymongo
+bson
+opencage
+Werkzeug
+bcrypt
