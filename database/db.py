@@ -1,7 +1,7 @@
 from pymongo import MongoClient
 from bcrypt import hashpw, gensalt
 
-client = MongoClient("mongodb+srv://rohanpatil:Patil2909@farmapp.wuxmi.mongodb.net/?retryWrites=true&w=majority&appName=Farmapp")
+client = MongoClient("key")
 db = client['FarmApp']
 users_collection = db['users']
 
